@@ -1,5 +1,7 @@
 name: Vigilar el clima del club
 
+# Cada 10 minutos (hora UTC). GitHub puede atrasar o saltear alguna corrida
+# cuando tiene mucha carga; la app igual evalúa cada vez que alguien la usa.
 on:
   schedule:
     - cron: "*/10 * * * *"
